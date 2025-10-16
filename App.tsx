@@ -1,4 +1,3 @@
-import { ScreenContent } from 'components/ScreenContent';
 import { StatusBar } from 'expo-status-bar';
 import './global.css';
 import { View, StyleSheet, Text, ScrollView, Image } from 'react-native';
@@ -31,7 +30,6 @@ export default function App() {
               className="rounded-2xl"
               style={styles.hero}
             />
-            <View className="absolute inset-0 rounded-2xl bg-[url('./assets/hero.jpg')] bg-cover" />
             <View className="absolute inset-0 items-center justify-center px-6">
               <Text className="text-center text-2xl font-bold text-white">
                 Segar dari Laut Nusantara
